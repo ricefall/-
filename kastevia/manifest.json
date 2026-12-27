@@ -1,0 +1,55 @@
+{
+  "repo": "ricefall/-",
+  "subdir": "kastevia",
+  "branch": "main",
+  "cdnBases": [
+    "https://testingcf.jsdelivr.net/gh/ricefall/-@main/kastevia",
+    "https://fastly.jsdelivr.net/gh/ricefall/-@main/kastevia",
+    "https://raw.githubusercontent.com/ricefall/-/main/kastevia",
+    "https://cdn.jsdelivr.net/gh/ricefall/-@main/kastevia",
+    "https://gcore.jsdelivr.net/gh/ricefall/-@main/kastevia"
+  ],
+  "uploaded": {
+    "avatars/ayano_avatar.webp": 18786,
+    "cover/ayano_cover.webp": 159688,
+    "familiars/128/01_1.webp": 11434,
+    "familiars/128/01_2.webp": 13058,
+    "familiars/128/02_1.webp": 12030,
+    "familiars/128/03_1.webp": 13890,
+    "familiars/128/03_2.webp": 15556,
+    "familiars/128/03_3.webp": 16896,
+    "familiars/128/05_1.webp": 14144,
+    "familiars/128/05_2.webp": 12598,
+    "familiars/128/05_3.webp": 12602,
+    "familiars/512/01_1.webp": 20174,
+    "familiars/512/01_2.webp": 30394,
+    "familiars/512/02_1.webp": 27512,
+    "familiars/512/03_1.webp": 22488,
+    "familiars/512/03_2.webp": 33954,
+    "familiars/512/03_3.webp": 55046,
+    "familiars/512/05_1.webp": 23266,
+    "familiars/512/05_2.webp": 22450,
+    "familiars/512/05_3.webp": 29780
+  },
+  "reservedFamiliars": [
+    "01_3",
+    "02_2",
+    "02_3",
+    "04_1",
+    "04_2",
+    "04_3",
+    "06_1",
+    "06_2",
+    "06_3"
+  ],
+  "reservedHeroines": [
+    "ayano",
+    "mia",
+    "aoi",
+    "shizuru",
+    "anastasia",
+    "rinne",
+    "claire",
+    "yoruri"
+  ]
+}
