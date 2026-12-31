@@ -1,8 +1,8 @@
 {
-  "version": "1.0.1",
-  "sha256": "74d11f2a1c98a116a57f23f78178debd0f2e805cbc8ec5ceb5bc903806ff4493",
-  "notice": "修复自动更新源、蚀心入魔纪要表读取、最新消息置顶与未读小红点",
-  "scriptCommit": "fd8220fc74ce",
+  "version": "1.0.2",
+  "sha256": "419f8f697432d884610b186d139e60ae73c6ae1d3d7ef9414d5c732280c2b635",
+  "notice": "接入全部64张角色WebP、正文NSFW体位/高潮插图正则与苏潋像素GIF战斗立绘",
+  "scriptCommit": "cde176095e05",
   "minCardVersion": "1.0.0",
-  "updatedAt": "2026-12-31T17:22:33Z"
+  "updatedAt": "2026-12-31T17:38:03Z"
 }
