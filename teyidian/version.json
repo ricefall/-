@@ -1,8 +1,8 @@
 {
   "version": "1.0.5",
-  "sha256": "6a2183829d4663fac7dd90a08556673a2e1dc18ca889d27cfaacdeb4d156fd68",
+  "sha256": "4567ecb49b9e8c9784deb8da81aa7ef0c275911f157a4b6e0555e1ee96643d4c",
   "notice": "v1.0.5: 修复小手机世界书写入schema与桥接、三层持久化防退出丢记录、隔离双iframe竞态并移除第5/6测试开场白",
-  "scriptCommit": "9b94c89ed707",
+  "scriptCommit": "b4e6c5cafb3f",
   "minCardVersion": "1.0.0",
-  "updatedAt": "2026-12-31T18:21:45Z"
+  "updatedAt": "2026-12-31T18:24:04Z"
 }
