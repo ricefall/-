@@ -1,8 +1,8 @@
 {
-  "version": "1.0.4",
-  "sha256": "146ed8809e498a5343da538d84d6e8d04238870937ebeac0358a6e6850f2ae3f",
-  "notice": "v1.0.4: 换装苏潋A版6头身HD-2D透明动态GIF、小手机档案页升级为完整状态栏+子宫可视化+六部位敏感度面板",
-  "scriptCommit": "f23fb2b5dffb",
+  "version": "1.0.5",
+  "sha256": "6a2183829d4663fac7dd90a08556673a2e1dc18ca889d27cfaacdeb4d156fd68",
+  "notice": "v1.0.5: 修复小手机世界书写入schema与桥接、三层持久化防退出丢记录、隔离双iframe竞态并移除第5/6测试开场白",
+  "scriptCommit": "9b94c89ed707",
   "minCardVersion": "1.0.0",
-  "updatedAt": "2026-12-31T17:57:20Z"
+  "updatedAt": "2026-12-31T18:21:45Z"
 }
