@@ -1,8 +1,8 @@
 {
-  "version": "1.0.2",
-  "sha256": "419f8f697432d884610b186d139e60ae73c6ae1d3d7ef9414d5c732280c2b635",
-  "notice": "接入全部64张角色WebP、正文NSFW体位/高潮插图正则与苏潋像素GIF战斗立绘",
-  "scriptCommit": "cde176095e05",
+  "version": "1.0.3",
+  "sha256": "82fa69887f34f6bfce68def6d3f97ba789fb20eb84a15ea2a1d25f652b2b8606",
+  "notice": "v1.0.3: 修复小手机滚动与底栏裁切、放大战斗苏潋立绘、修复正文插图正则多块/gm匹配并新增第6开场白测试草稿",
+  "scriptCommit": "48080c4fae73",
   "minCardVersion": "1.0.0",
-  "updatedAt": "2026-12-31T17:38:03Z"
+  "updatedAt": "2026-12-31T17:48:48Z"
 }
