@@ -10,21 +10,35 @@
     "https://gcore.jsdelivr.net/gh/ricefall/-@main/teyidian"
   ],
   "uploaded": {
+    "enemies/128/ghost_cat_granny.webp": 12006,
     "enemies/128/ghost_copper_jiangshi.webp": 6120,
+    "enemies/128/ghost_hanba.webp": 11754,
     "enemies/128/ghost_huaihun_wraith.webp": 11796,
+    "enemies/128/ghost_huangxian.webp": 12614,
+    "enemies/128/ghost_huapi.webp": 10958,
     "enemies/128/ghost_opera_water.webp": 14012,
     "enemies/128/ghost_paper_boy.webp": 7004,
     "enemies/128/ghost_paper_bride.webp": 9780,
     "enemies/128/ghost_red_bride_boss.webp": 15984,
     "enemies/128/ghost_soul_broker.webp": 9360,
     "enemies/128/ghost_wuyu_cult.webp": 11292,
+    "enemies/512/ghost_cat_granny.webp": 32454,
     "enemies/512/ghost_copper_jiangshi.webp": 18012,
+    "enemies/512/ghost_hanba.webp": 43040,
     "enemies/512/ghost_huaihun_wraith.webp": 42368,
+    "enemies/512/ghost_huangxian.webp": 42366,
+    "enemies/512/ghost_huapi.webp": 31742,
     "enemies/512/ghost_opera_water.webp": 52854,
     "enemies/512/ghost_paper_boy.webp": 20018,
     "enemies/512/ghost_paper_bride.webp": 34248,
     "enemies/512/ghost_red_bride_boss.webp": 57826,
     "enemies/512/ghost_soul_broker.webp": 36694,
     "enemies/512/ghost_wuyu_cult.webp": 39678
-  }
+  },
+  "pending": [
+    "ghost_changgui",
+    "ghost_diaosi",
+    "ghost_corpse_herder",
+    "ghost_yinbing"
+  ]
 }
