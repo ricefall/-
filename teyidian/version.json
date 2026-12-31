@@ -1,8 +1,8 @@
 {
-  "version": "1.0.3",
-  "sha256": "82fa69887f34f6bfce68def6d3f97ba789fb20eb84a15ea2a1d25f652b2b8606",
-  "notice": "v1.0.3: 修复小手机滚动与底栏裁切、放大战斗苏潋立绘、修复正文插图正则多块/gm匹配并新增第6开场白测试草稿",
-  "scriptCommit": "48080c4fae73",
+  "version": "1.0.4",
+  "sha256": "146ed8809e498a5343da538d84d6e8d04238870937ebeac0358a6e6850f2ae3f",
+  "notice": "v1.0.4: 换装苏潋A版6头身HD-2D透明动态GIF、小手机档案页升级为完整状态栏+子宫可视化+六部位敏感度面板",
+  "scriptCommit": "f23fb2b5dffb",
   "minCardVersion": "1.0.0",
-  "updatedAt": "2026-12-31T17:48:48Z"
+  "updatedAt": "2026-12-31T17:57:20Z"
 }
