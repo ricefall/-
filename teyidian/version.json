@@ -1,0 +1,8 @@
+{
+  "version": "1.0.1",
+  "sha256": "74d11f2a1c98a116a57f23f78178debd0f2e805cbc8ec5ceb5bc903806ff4493",
+  "notice": "修复自动更新源、蚀心入魔纪要表读取、最新消息置顶与未读小红点",
+  "scriptCommit": "fd8220fc74ce",
+  "minCardVersion": "1.0.0",
+  "updatedAt": "2026-12-31T17:22:33Z"
+}
