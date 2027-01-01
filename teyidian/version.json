@@ -1,8 +1,8 @@
 {
-  "version": "1.0.6",
-  "sha256": "52d5f61c8a7abf461f4161f5200fd610635e512e802f2baf7d5375dbd60dba92",
-  "notice": "v1.0.6: 移除状态栏实时调试台、更换正式卡面、彻底修复热更新coreReady误回滚与多镜像并发竞速、手机端全屏面板与触控优化",
-  "scriptCommit": "41f657bee005",
+  "version": "1.0.7",
+  "sha256": "28a2dc073ce7cb3fece765bd789a8c5074081a99bd1505de9a66e8eaf31ad830",
+  "notice": "v1.0.7: 修复手机端悬浮手机窗消失bug（显式像素尺寸+visualViewport适配+重挂载与显示兜底+手机端悬浮球位置夹紧）",
+  "scriptCommit": "57abfe66bc4b",
   "minCardVersion": "1.0.0",
-  "updatedAt": "2027-01-01T02:35:10Z"
+  "updatedAt": "2027-01-01T07:37:49Z"
 }
