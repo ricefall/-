@@ -1,8 +1,8 @@
 {
-  "version": "1.0.5",
-  "sha256": "4567ecb49b9e8c9784deb8da81aa7ef0c275911f157a4b6e0555e1ee96643d4c",
-  "notice": "v1.0.5: 修复小手机世界书写入schema与桥接、三层持久化防退出丢记录、隔离双iframe竞态并移除第5/6测试开场白",
-  "scriptCommit": "b4e6c5cafb3f",
+  "version": "1.0.6",
+  "sha256": "52d5f61c8a7abf461f4161f5200fd610635e512e802f2baf7d5375dbd60dba92",
+  "notice": "v1.0.6: 移除状态栏实时调试台、更换正式卡面、彻底修复热更新coreReady误回滚与多镜像并发竞速、手机端全屏面板与触控优化",
+  "scriptCommit": "41f657bee005",
   "minCardVersion": "1.0.0",
-  "updatedAt": "2026-12-31T18:24:04Z"
+  "updatedAt": "2027-01-01T02:35:10Z"
 }
