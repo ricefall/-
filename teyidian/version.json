@@ -1,8 +1,8 @@
 {
-  "version": "1.0.8",
-  "sha256": "94474e87befd1a877e97a72b50aac43e66264cdfd7743a679859ad1e5a0a1c57",
-  "notice": "v1.0.8: 新增祝月芷/万傅情/殇殇三大女主与三条三阶段支线大案，4张HD-2D像素动图(含灵)，灵案破后解锁4人满编与5套独立技能池",
-  "scriptCommit": "96a4edbca42e",
+  "version": "1.0.9",
+  "sha256": "faa148e03200243ef0b00d690e0af00da66e14a00e22fc01ba160c50ef119a92",
+  "notice": "世界书v2(七女主全协议/殇殇琴棋书画第一艺姬/纯爱三支线首战Boss) + 敌方动态压制(≥最高角+2) + 多类型协同AI",
+  "scriptCommit": "",
   "minCardVersion": "1.0.0",
-  "updatedAt": "2027-01-01T10:24:26Z"
+  "updatedAt": "2027-01-01T16:02:01Z"
 }
