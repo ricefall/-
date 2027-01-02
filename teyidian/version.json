@@ -1,8 +1,8 @@
 {
-  "version": "1.0.12",
-  "sha256": "ff51c8f2460a47ffe20e82aa38e9c8fffea17eebda1eeeff04736e83cffae29d",
-  "notice": "参考高三小手机：祝月芷/万傅情/殇殇及古魂群聊默认置灰未解锁，须通过各自支线/剧情解锁",
-  "scriptCommit": "ea71a21bdca457dcabb486cc56bb45eea739c4cd",
+  "version": "1.0.13",
+  "sha256": "69acc25f124f3b75def8b9d69d72944f11a8962be2c40c06de0388c3bb07aab4",
+  "notice": "v1.0.13: 修复重复领工资与金额回滚消失 bug（宿主 MVU 双作用域持久化+落盘、跨年 YYYY-MM 薪资锁、pendingDeltas 防回滚守护、旧档重复工资流水自动去重并校正余额）",
+  "scriptCommit": "f513203974fe",
   "minCardVersion": "1.0.0",
-  "updatedAt": "2027-01-02T04:30:39Z"
+  "updatedAt": "2027-01-02T16:38:55Z"
 }
