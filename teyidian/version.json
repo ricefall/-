@@ -1,8 +1,8 @@
 {
-  "version": "1.0.11",
-  "sha256": "337694b7dbc01aba6694db03126d166a16bc3a42e4a9b906507c059f43699ba5",
-  "notice": "开局万傅情/殇殇好感归零(除祝月芷外) + 彻底修复跨存档世界书污染(chatId归属标记+修复savePhoneCache串档+空新档自动清理+延迟切档补发)",
-  "scriptCommit": "9a4c02471a0f539125cec2e3eadc962520933df9",
+  "version": "1.0.12",
+  "sha256": "ff51c8f2460a47ffe20e82aa38e9c8fffea17eebda1eeeff04736e83cffae29d",
+  "notice": "参考高三小手机：祝月芷/万傅情/殇殇及古魂群聊默认置灰未解锁，须通过各自支线/剧情解锁",
+  "scriptCommit": "",
   "minCardVersion": "1.0.0",
-  "updatedAt": "2027-01-01T17:27:02Z"
+  "updatedAt": "2027-01-02T04:30:39Z"
 }
